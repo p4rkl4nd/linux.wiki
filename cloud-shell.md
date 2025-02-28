@@ -1,7 +1,7 @@
 # Easy Access to Google Cloud Shell
 
 An easy way to access the Cloud Shell is by the [shell.cloud.google.com](https://shell.cloud.google.com) url.  *You must
-access this from a browser tab that is currently logged into GCP with your `stu.parkland.edu` email address.*
+access this from a browser tab that is currently logged into GCP/Google with your `stu.parkland.edu` email address.*
 
 If your shell opens up in 'Editor' mode with the Code OSS IDE open (like in the image below); Click on the round pencil
 icon in the top right corner to toggle the IDE view.  This will increase the size of your terminal shell view.  You can
