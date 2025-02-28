@@ -35,7 +35,7 @@ Generate a key for yourself and copy the public key part to the remote `authoriz
 ```sh
 ssh-keygen -t ed25519 -C testy@csc271 -f .ssh/testy-csc271
 cat .ssh/testy-csc271.pub | ssh testy@csc271.p4rkl4nd.net "cat >> .ssh/authorized_keys"
-ssh -i testy testy@csc271.p4rkl4nd.net
+ssh -i .ssh/testy-csc271 testy@csc271.p4rkl4nd.net
 touch ~/.csc271_ssh-ok
 exit
 ```
@@ -44,9 +44,9 @@ To prove that this process works you can use `testy`'s private key below.  If yo
 account, you could try to add your public key to `/home/testy/.ssh/authorized_keys`.  Just be sure to append it (i.e.
 don't remove `testy`'s public key).  If that works, then the issue on your account is probably a permissions problem.
 
-*Note: Even though public keys often contain 'comments' that mimic user names (ie. `testy@csc271`), they are not
-actually assigned to any account.  Keys can be reused across any number of accounts.  E.g. it's common to have a single
-private key that is used for shell access, git repository management, file transfer, automation, etc.*
+*Note: Even though public keys often contain 'comments' that mimic user names (ie. `testy@csc271`), they are not*
+*actually assigned to any account.  Keys can be reused across any number of accounts.  E.g. it's common to have a single*
+*private key that is used for shell access, git repository management, file transfer, automation, etc.*
 
 ```
 -----BEGIN OPENSSH PRIVATE KEY-----
