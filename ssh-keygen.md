@@ -34,8 +34,8 @@ Generate a key for yourself and copy the public key part to the remote `authoriz
 
 ```sh
 ssh-keygen -t ed25519 -C testy@csc271 -f .ssh/testy-csc271
-cat .ssh/testy-csc271.pub | ssh testy@csc271.wcravens.com "cat >> .ssh/authorized_keys"
-ssh -i testy testy@csc271.wcravens.com
+cat .ssh/testy-csc271.pub | ssh testy@csc271.p4rkl4nd.net "cat >> .ssh/authorized_keys"
+ssh -i testy testy@csc271.p4rkl4nd.net
 touch ~/.csc271_ssh-ok
 exit
 ```
