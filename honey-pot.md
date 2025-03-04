@@ -29,10 +29,15 @@ gcloud compute instances create gce-honey-pot \
   --network-interface=network-tier=PREMIUM,stack-type=IPV4_ONLY,subnet=vpc-honey-pot
 ```
 
+## SSH into your new vm.
+```sh
+gcloud compute ssh gce-honey-pot
+```
+
 ## Listen on port 3389 for 'whatever'.  *`tee` is used to 'split' STDOUT to both file and console STDOUT.*
 
 ```sh
-ncat -lk 3389 | tee 3389.txt
+testy@gce-honey-pot:~$ ncat -lk 3389 | tee 3389.txt
 ```
 
 Look at `/etc/services` for a list of standard services and thier ports.  Setup more than one honeypot. What ports get the most traffic?  Can we assume that all traffic is malicious?
