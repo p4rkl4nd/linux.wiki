@@ -4,7 +4,6 @@
 
 ```sh
 gcloud compute networks create vpc-honey-pot \
-  --project=parkland-csc118-sp2025 \
   --description="Fly trap" \
   --subnet-mode=auto \
   --mtu=1460 \
