@@ -1,1 +1,1 @@
-Welcome to the csc271 wiki!
+Welcome to the linux wiki!
