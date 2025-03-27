@@ -12,7 +12,7 @@ By the end of this lab, students will be able to:
 
 ### Pre-Lab Setup
 - Ensure you have access to the Google Cloud Environment logged in with your Parkland Student ID.
-- Acces the cloud shell via [shell.cloud.googl.com](https://shell.cloud.google.com)
+- Acces the cloud shell via [shell.cloud.google.com](https://shell.cloud.google.com)
 
 *It takes a minute for your GCP shell virual machine to start.*
 
