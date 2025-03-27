@@ -8,7 +8,7 @@ By the end of this lab, students will be able to:
 - Use basic file inspection and manipulation commands
 - Understand file permissions and ownership
 
-## Lab Duration: Approximately 2 hours
+## Lab Duration
 
 ### Pre-Lab Setup
 - Ensure you have access to the Google Cloud Environment logged in with your Parkland Student ID.
@@ -24,7 +24,7 @@ Install some tools by running the following commands in your GCP shell.
 sudo apt-get -y install tree
 ```
 
-### Part 1: Basic Navigation and File System Exploration (30 minutes)
+### Part 1: Basic Navigation and File System Exploration
 
 #### Exercise 1.1: File System Navigation
  - Open a terminal window
@@ -52,7 +52,7 @@ Setup: Make sure you start in your home directory by using `cd ~` or `cd` withou
    ```
  - Use `tree` or `find .` to visualize the directory structure
 
-### Part 2: File Manipulation (30 minutes)
+### Part 2: File Manipulation
 
 #### Exercise 2.1: File Creation and Editing
  - Create a new text file using `touch sample.txt`
@@ -76,7 +76,7 @@ Setup: Make sure you start in your home directory by using `cd ~` or `cd` withou
    - `wc sample.txt` (word, line, character count)
    - `grep "search_term" sample.txt` (search for specific text)
 
-### Part 3: Shell Environment and Permissions (30 minutes)
+### Part 3: Shell Environment and Permissions
 
 #### Exercise 3.1: Shell Environment
  - View current environment variables:
@@ -110,7 +110,7 @@ Setup: Make sure you start in your home directory by using `cd ~` or `cd` withou
    sudo chown root:root permissions_demo.txt
    ```
 
-### Part 4: Advanced File Operations (30 minutes)
+### Part 4: Advanced File Operations
 
 #### Exercise 4.1: Searching and Filtering
  - Use `find` to locate files:
