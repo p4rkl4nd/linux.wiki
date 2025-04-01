@@ -1,1 +1,0 @@
-New shiny custom sidebar
