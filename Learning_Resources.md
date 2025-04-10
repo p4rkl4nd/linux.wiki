@@ -2,8 +2,7 @@
 
 ## Courses
 
-[Linux Upskill Challenge](https://www.reddit.com/r/linuxupskillchallenge/comments/1jiccaa/please_read_this_first_how_this_works_faq/)
-- [Intro and Table of Contents](https://github.com/livialima/linuxupskillchallenge/blob/master/docs/index.md)
+[Linux Upskill Challenge](https://github.com/livialima/linuxupskillchallenge/blob/master/docs/index.md)
 
 ## Books
 
