@@ -2,6 +2,8 @@
 
 ## Courses
 
+[Software Carpentry - Introducing the Shell](https://swcarpentry.github.io/shell-novice/01-intro.html)
+
 [Linux Upskill Challenge](https://github.com/livialima/linuxupskillchallenge/blob/master/docs/index.md)
 
 ## Books
