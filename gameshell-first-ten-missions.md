@@ -13,7 +13,6 @@
 Go to the top of the main tower of the castle.
 
 Commands: cd, pwd, ls, gsh check, gsh reset
- $ sudo apt install gettext man-db procps psmisc nano tree ncal x11-apps wget
 ```
 
 Lets look at the world (directory structure) with the `tree` command.
