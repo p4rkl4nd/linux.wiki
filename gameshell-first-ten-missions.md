@@ -1,12 +1,5 @@
 # GameShell first ten missions walk-through
 
-## Setup
-```
- $ sudo apt install gettext man-db procps psmisc nano tree ncal x11-apps wget
- $ wget https://github.com/phyver/GameShell/releases/download/latest/gameshell.sh
- $ bash gameshell
-```
-
 ## Mission 1
 
 ```
