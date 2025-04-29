@@ -1,4 +1,4 @@
-# Review topics for Midterm / Spring Break
+# Review topics for Final
 
 ## GCloud 
 
@@ -7,14 +7,14 @@
  - Setup VM 
  - Firewall Rules 
 
-## Sockets (fifo) 
+## [Sockets (fifo)](sockets.md)
 
 - IP addrs: Ports 
   - `ip`, `ss`
 - `mkfifo`
 - `netcat` or `nc`; Berkley flavour
 
-## Services
+## [Services](services)
   - HTTP/S
     - Custom Response Headers
     - Require Request Headers
@@ -24,7 +24,7 @@
   - Netcat Toys
 
 
-## Secure Shell
+## [Secure Shell](ssh)
 
 - Public Key Ecryption
 - `sshd_config` - Key requirements
@@ -35,7 +35,7 @@
 - `useradd` with known 'public-key'
 
 
-## Sniffing / Port Scanning
+## [Sniffing / Port Scanning](sniffing_port_scanning)
   - `nmap`
   - `ncat`
   - `tcpdump`
