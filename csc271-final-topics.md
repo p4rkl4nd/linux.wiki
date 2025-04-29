@@ -7,7 +7,7 @@
  - Setup VM 
  - Firewall Rules 
 
-## [Sockets (fifo)](sockets.md)
+## [Sockets (fifo)](sockets)
 
 - IP addrs: Ports 
   - `ip`, `ss`
