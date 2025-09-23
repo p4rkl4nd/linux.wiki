@@ -11,6 +11,7 @@
 [The Linux Command Line - 2nd Edition](https://www.linuxcommand.org/tlcl.php)
 
 [How Linux Works, 3rd Edition](https://www.google.com/books/edition/How_Linux_Works_3rd_Edition/73okEAAAQBAJ)
+
 ```
 Author Bio 
 Brian Ward has been working with Linux since 1993. He is also the author of The Linux Kernel-HOWTO, The Book of VMware (No Starch Press), and The Linux Problem Solver (No Starch Press).
@@ -46,6 +47,6 @@ Chapter 17: Virtualization
 
 [Create a Virtual Linux Workstation](https://cloud.google.com/compute/docs/virtual-workstation/linux)
 
+[Set up Chrome Remote Desktop for Linux on Compute Engine](https://cloud.google.com/architecture/chrome-desktop-remote-on-compute-engine)
 
 [UNIX and Linux System Administration Handbook - 5th Edition](https://www.google.com/books/edition/UNIX_and_Linux_System_Administration_Han/f7M1DwAAQBAJ)
-

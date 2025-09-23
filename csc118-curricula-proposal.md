@@ -17,7 +17,7 @@
 
 By the end of this course, students will be able to:
 
-1. Understand Linux history, distributions, and open-source principles.
+1. Understand Linux history, distributions, and open-source principles.  (GNU/Linux)
 2. Navigate the Linux filesystem using a GUI and shell.
 3. Use basic and advanced command-line tools.
 4. Install, configure, and manage Linux systems.
