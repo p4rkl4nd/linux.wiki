@@ -103,10 +103,6 @@ command > output.txt 2>&1
 # Redirect stdout to stderr (useful in scripts)
 echo "Error message" 1>&2
 
-# Swap stdout and stderr
-command 3>&1 1>&2 2>&3 3>&-
-```
-
 **Opening Custom File Descriptors**
 
 You can create your own file descriptors (3-9 are commonly used):
