@@ -1,4 +1,4 @@
-# Lab: Chapters 7 & 8 - Shell Expansion and Keyboard Tricks
+# Lab: TLCL Chapters 7 & 8 - Shell Expansion and Keyboard Tricks
 
 **Course:** The Linux Command Line (TLCL)  
 **Chapters Covered:** Chapter 7 (Seeing the World as the Shell Sees It) & Chapter 8 (Advanced Keyboard Tricks)  
