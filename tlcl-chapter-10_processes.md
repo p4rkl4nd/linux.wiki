@@ -207,9 +207,9 @@ pidof program                # Find PID of running program
 
 ---
 
-## Exercises
+## Exercises 
 
-### Exercise 1: Process Exploration
+### Exercise 1: Process Exploration 
 
 1. View your current processes:
    ```bash
@@ -247,7 +247,7 @@ pidof program                # Find PID of running program
 - How many total processes are running?
 - What is the oldest process on the system?
 
-### Exercise 2: Using `top`
+### Exercise 2: Using `top` 
 
 1. Launch `top`:
    ```bash
@@ -271,7 +271,7 @@ pidof program                # Find PID of running program
 - What process is using the most CPU?
 - How much total memory is being used?
 
-### Exercise 3: Background Jobs and Job Control
+### Exercise 3: Background Jobs and Job Control 
 
 1. Start a simple background process:
    ```bash
@@ -375,7 +375,7 @@ pidof program                # Find PID of running program
 - When should you use `kill -9`?
 - How can you kill a process by name instead of PID?
 
-### Exercise 5: Process Priority
+### Exercise 5: Process Priority 
 
 1. Start a process with low priority:
    ```bash
@@ -421,7 +421,7 @@ pidof program                # Find PID of running program
 - Can regular users increase process priority?
 - When would you want to use `nice` or `renice`?
 
-### Exercise 6: Hangup Immunity with `nohup`
+### Exercise 6: Hangup Immunity with `nohup` 
 
 1. Create a test script:
    ```bash
@@ -463,7 +463,7 @@ pidof program                # Find PID of running program
 - When is `nohup` useful?
 - Does the process survive terminal disconnection?
 
-### Exercise 7: Advanced Process Management
+### Exercise 7: Advanced Process Management 
 
 1. View process tree:
    ```bash
@@ -507,7 +507,7 @@ pidof program                # Find PID of running program
 
 ---
 
-## Challenge Questions
+## Challenge Questions 
 
 ### Section A: Conceptual Understanding
 
