@@ -1,4 +1,4 @@
-# Lab: Chapter 10 - Processes
+# Chapter 10 - Processes
 
 **Objectives:** Understand Linux process management, learn to view, control, and manage processes using command-line tools
 
