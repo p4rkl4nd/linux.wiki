@@ -1,5 +1,5 @@
 # Chapter 24: Writing Your First Script
-## Lab Guide with Outline, Exercises, and Challenges
+## Lab Guide with Outline, Exercises, and Challenges 
 
 ---
 
@@ -646,7 +646,7 @@ firefox report.html
 
 ## EXERCISES (90-minute lab)
 
-### Setup (5 minutes)
+### Setup 
 
 **Prepare your environment:**
 
@@ -674,7 +674,7 @@ firefox report.html
 
 ---
 
-### Exercise 1: Your First Script (10 minutes)
+### Exercise 1: Your First Script 
 
 **Objective:** Create and run a basic shell script.
 
@@ -733,7 +733,7 @@ firefox report.html
 
 ---
 
-### Exercise 2: Understanding PATH (10 minutes)
+### Exercise 2: Understanding PATH 
 
 **Objective:** Learn how the shell finds executables.
 
@@ -789,7 +789,7 @@ firefox report.html
 
 ---
 
-### Exercise 3: Working with Variables (15 minutes)
+### Exercise 3: Working with Variables 
 
 **Objective:** Practice creating and using variables.
 
@@ -872,7 +872,7 @@ firefox report.html
 
 ---
 
-### Exercise 4: Command Substitution (10 minutes)
+### Exercise 4: Command Substitution 
 
 **Objective:** Learn to capture command output in variables.
 
@@ -940,7 +940,7 @@ firefox report.html
 
 ---
 
-### Exercise 5: Here Documents (15 minutes)
+### Exercise 5: Here Documents 
 
 **Objective:** Master here document syntax for multi-line output.
 
@@ -1020,7 +1020,7 @@ firefox report.html
 
 ---
 
-### Exercise 6: Script with Multiple Features (15 minutes)
+### Exercise 6: Script with Multiple Features 
 
 **Objective:** Create a practical script combining multiple concepts.
 
@@ -1107,7 +1107,7 @@ firefox report.html
 
 ---
 
-### Exercise 7: Quoting and Special Characters (10 minutes)
+### Exercise 7: Quoting and Special Characters 
 
 **Objective:** Understand quoting rules and special character handling.
 
@@ -1175,7 +1175,7 @@ firefox report.html
 
 ---
 
-### Exercise 8: Debugging Scripts (5 minutes)
+### Exercise 8: Debugging Scripts 
 
 **Objective:** Learn basic script debugging techniques.
 
