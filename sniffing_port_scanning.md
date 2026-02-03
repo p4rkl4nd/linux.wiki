@@ -110,7 +110,7 @@ We can look at the response packet and expand the packet details to view the sit
 
 This is a brief example of how to analyze network packets using `tcpdump` and `wireshark`, but both tools are quite versatile and are capable of significantly more advanced capture and analysis.
 
-[1]: ./ws_homepage.png
-[2]: ./ws_analysis.png
-[3]: ./ws_filtered.png
-[4]: ./ws_htmlcontent.png
+[1]: ./wireshark/ws_homepage.png
+[2]: ./wireshark/ws_analysis.png
+[3]: ./wireshark/ws_filtered.png
+[4]: ./wireshark/ws_htmlcontent.png
